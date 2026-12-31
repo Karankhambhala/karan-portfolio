@@ -341,7 +341,7 @@ dialog p{margin-top:12px}
  .film-poster:hover,.film-poster:focus-visible{box-shadow:0 8px 20px #0002}
 }
 .film-poster{display:block;width:100%;cursor:zoom-in}
-.film-poster img{object-fit:contain;background:#eee}
+.film-poster img{object-fit:cover;object-position:center;background:#eee}
 .copy-email{color:var(--muted);font-size:inherit;font-weight:500;line-height:inherit;text-align:left}
 .copy-email:hover{text-decoration:underline;text-underline-offset:4px;color:var(--ink)}
 .copy-email[data-copied=true]{color:var(--ink);font-weight:700}
@@ -353,5 +353,3 @@ dialog p{margin-top:12px}
  .motion-reveal{transition:opacity .6s var(--motion-ease),translate .65s var(--motion-ease);transition-delay:var(--reveal-delay,0ms)}
 }
 
-/* Clean full-bleed portrait artwork for the corrected film cards. */
-.film-poster img.poster-fill{object-fit:cover}

@@ -29,3 +29,7 @@ Film posters and album artwork are used as identification for Karan’s personal
 ### Corrected film poster sources
 - Scent of a Woman — https://cinetown.org/people/profile/jamesrebhorn
 - Life Is Beautiful — https://evrimagaci.org/eser/hayat-guzeldir-317
+
+### Film poster improvements
+- The Odyssey — official Universal Pictures film website (https://www.odysseymovie.ca/synopsis/), 1400 × 2068.
+- Project Hail Mary — IMAX theatrical poster via IMP Awards (https://www.impawards.com/2026/project_hail_mary_ver6_xlg.html), 1013 × 1500.
