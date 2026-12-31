@@ -25,3 +25,7 @@ Film posters and album artwork are used as identification for Karan’s personal
 - dirty: Of Monsters and Men - My Head Is An Animal (Pink Vinyl) - Pop Music (https://www.pop-music.ca/of-monsters-and-men-my-head-is-an-animal-pink-viny.html)
 - keh: ‎KEH DO KI YE JHOOT HAI - Single - Album by Dhanji & Circle Tone - Apple Music (https://music.apple.com/in/album/keh-do-ki-ye-jhoot-hai-single/1764968991)
 - lost: Lost and Found (1996) (https://www.imdb.com/title/tt0117904/mediaviewer/rm3805092352/)
+
+### Corrected film poster sources
+- Scent of a Woman — https://cinetown.org/people/profile/jamesrebhorn
+- Life Is Beautiful — https://evrimagaci.org/eser/hayat-guzeldir-317

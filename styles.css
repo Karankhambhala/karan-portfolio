@@ -352,3 +352,6 @@ dialog p{margin-top:12px}
 @media(prefers-reduced-motion:no-preference){
  .motion-reveal{transition:opacity .6s var(--motion-ease),translate .65s var(--motion-ease);transition-delay:var(--reveal-delay,0ms)}
 }
+
+/* Clean full-bleed portrait artwork for the corrected film cards. */
+.film-poster img.poster-fill{object-fit:cover}
