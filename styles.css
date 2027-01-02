@@ -43,13 +43,8 @@ h3{letter-spacing:-.02em;font-size:29px}
 .intro .actions .button:first-child{min-width:126px}
 .intro .actions .button:nth-child(2){min-width:120px}
 .portrait{aspect-ratio:438/400;background:#fff}
-.peel-sticker{position:absolute;right:-20px;bottom:-20px;width:84px;height:84px;background:var(--accent);border:2px solid #111;border-radius:50%;font:700 13px/1.05 Inter,sans-serif;transform:rotate(10deg);box-shadow:3px 4px 0 #111;display:grid;place-items:center;text-align:center;transition:transform .35s,background .35s;z-index:1}
-.peel-sticker:hover{transform:rotate(-4deg) scale(1.06)}
-.peel-sticker:after{content:"";position:absolute;bottom:2px;right:2px;width:23px;height:23px;border-radius:80% 0 70% 0;background:linear-gradient(135deg,#fff 45%,#b2b2b2 75%,transparent 76%);transition:transform .3s}
-.peel-sticker[aria-expanded=true]{background:#fff;transform:rotate(-9deg)}
-.peel-sticker[aria-expanded=true]:after{transform:scale(0)}
-.sticker-back,.peel-sticker[aria-expanded=true] .sticker-front{display:none}
-.peel-sticker[aria-expanded=true] .sticker-back{display:block}
+
+
 .tabs{display:flex;gap:26px;margin:25px 0 24px}
 .tabs button{min-width:145px;border-bottom:1px solid #ccc;text-align:left;font-size:17px;color:var(--muted);padding:0 0 8px}
 .tabs button:nth-child(2){min-width:155px}
@@ -222,7 +217,7 @@ dialog p{margin-top:12px}
  .intro .actions{margin-top:14px;padding-top:0}
  .portrait{aspect-ratio:342/282}
  .portrait img{object-position:center 39%}
- .peel-sticker{width:66px;height:66px;font-size:11px;right:-9px;bottom:-9px}
+
  .section{margin-top:36px;padding-top:18px}
  h2,.case .section h2{font-size:31px;letter-spacing:-.022em}
  .section>h2+p.muted{font-size:14px;margin-top:8px}
@@ -319,7 +314,6 @@ dialog p{margin-top:12px}
 .scroll-progress{position:fixed;z-index:10;top:0;left:0;width:100%;height:3px;background:#111;transform:scaleX(0);transform-origin:left;pointer-events:none}
 @keyframes editorial-in{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
 @keyframes portrait-in{from{opacity:0;clip-path:inset(0 0 12% 0);translate:0 12px}to{opacity:1;clip-path:inset(0);translate:0 0}}
-@keyframes sticker-in{0%{opacity:0;scale:.82}100%{opacity:1;scale:1}}
 @keyframes panel-in{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
 @media(prefers-reduced-motion:no-preference){
  .homepage .intro-copy>p:first-child{animation:editorial-in .6s var(--motion-ease) both}
@@ -327,7 +321,7 @@ dialog p{margin-top:12px}
  .homepage .intro-description{animation:editorial-in .65s var(--motion-ease) .22s both}
  .homepage .intro .actions{animation:editorial-in .6s var(--motion-ease) .32s both}
  .homepage .portrait{animation:portrait-in .85s var(--motion-ease) .12s both}
- .homepage .peel-sticker{animation:sticker-in .55s var(--motion-ease) .56s both}
+
  .case-head>h1,.personal-intro h1{animation:editorial-in .65s var(--motion-ease) both}
  .case-head>.lede,.personal-intro>.lede{animation:editorial-in .6s var(--motion-ease) .13s both}
  .motion-reveal{opacity:0;translate:0 18px;transition:opacity .6s var(--motion-ease),translate .65s var(--motion-ease);transition-delay:var(--reveal-delay,0ms)}
@@ -353,3 +347,65 @@ dialog p{margin-top:12px}
  .motion-reveal{transition:opacity .6s var(--motion-ease),translate .65s var(--motion-ease);transition-delay:var(--reveal-delay,0ms)}
 }
 
+
+
+/* Approved Figma sticker pack — transparent, independent vector overlays.
+   Anchors belong to their original cards, not the image crop. */
+.portrait-sticker-anchor,.work,.be-posters,.interest,.bts-heading{position:relative;isolation:isolate}
+.portrait-sticker-anchor{min-width:0}
+.portrait::after{content:"";position:absolute;inset:0;pointer-events:none;background:url("assets/stickers/portrait-paper.jpg") center/cover no-repeat;mix-blend-mode:overlay}
+.portfolio-sticker{position:absolute;z-index:2;width:var(--sticker-width);height:auto;max-width:none;display:block;pointer-events:none;user-select:none;transform:rotate(var(--sticker-angle,0deg));transform-origin:center;transition:scale .25s cubic-bezier(.22,.8,.25,1),rotate .25s cubic-bezier(.22,.8,.25,1)}
+.sticker--hello{--sticker-width:clamp(104px,32%,141px);--sticker-angle:-11.19deg;left:-6.5%;bottom:-8%}
+.sticker--smiley{--sticker-width:clamp(83px,29%,127px);--sticker-angle:-9deg;right:-8%;top:-11%}
+.sticker--work{display:none}
+.sticker--artist-at-work{--sticker-width:clamp(78px,9.4vw,115px);--sticker-angle:8deg;right:-3%;top:-24px}
+.sticker--film-strip{--sticker-width:clamp(50px,21%,80px);--sticker-angle:-10deg;right:-3.5%;top:-10px}
+.sticker--headphones{--sticker-width:clamp(75px,28.5%,109px);--sticker-angle:8deg;right:-3%;top:-26px}
+.sticker--clapperboard{--sticker-width:clamp(83px,33%,126px);--sticker-angle:-20.47deg;right:-2%;top:-26px}
+.bts-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;min-height:98px;padding-right:min(22%,238px)}
+.bts-heading>div{min-width:0}
+.bts-heading .muted{margin-top:8px}
+.sticker--memories{--sticker-width:clamp(145px,16vw,196px);--sticker-angle:4deg;right:5%;top:-9px}
+.bts-section .bts-gallery{gap:24px;margin-top:32px}
+.bts-section .bts-tile{overflow:visible;isolation:isolate}
+.sticker--good-times{--sticker-width:clamp(100px,35%,136px);--sticker-angle:-7deg;right:-3%;top:-22px}
+.sticker--masking-tape{--sticker-width:clamp(68px,27%,108px)}
+.sticker--tape-top{--sticker-angle:9deg;left:5%;top:-11px}
+.sticker--tape-bottom{--sticker-angle:-10deg;right:7%;bottom:-20px;opacity:.96}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .portrait-sticker-anchor:hover>.portfolio-sticker,.interest:hover>.portfolio-sticker,.be-posters:hover>.portfolio-sticker,.bts-tile:hover>.portfolio-sticker{scale:1.045;rotate:2deg}
+}
+@keyframes portfolio-sticker-pop{0%{opacity:0;scale:.76}70%{opacity:1;scale:1.055}100%{opacity:1;scale:1}}
+@media(prefers-reduced-motion:no-preference){
+ .portfolio-sticker.sticker-pending{opacity:0;scale:.76}
+ .portfolio-sticker.sticker-popped{animation:portfolio-sticker-pop .48s cubic-bezier(.2,.68,.35,1) both}
+ .portrait-sticker-anchor .sticker--smiley{animation:portfolio-sticker-pop .54s .32s both}
+ .portrait-sticker-anchor .sticker--hello{animation:portfolio-sticker-pop .54s .44s both}
+}
+@media(max-width:1050px) and (min-width:681px){
+ .sticker--smiley{right:-6%}
+ .sticker--artist-at-work{right:-2%}
+ .sticker--film-strip{right:-1%}
+}
+@media(max-width:680px){
+ .sticker--hello{--sticker-width:clamp(92px,32%,113px);--sticker-angle:7deg;left:auto;right:1.5%;bottom:-11%}
+ .sticker--smiley{--sticker-width:65px;--sticker-angle:-8deg;right:auto;left:-9px;top:-17px}
+ .work>.muted{max-width:calc(100% - 82px)}
+ .sticker--work{display:block;--sticker-width:62px;--sticker-angle:-6deg;top:55px;right:5px}
+ .work .tabs{margin-top:34px}
+ .sticker--artist-at-work{--sticker-width:80px;right:-13px;top:-22px}
+ .sticker--film-strip{--sticker-width:45px;--sticker-angle:-9deg;left:-10px;right:auto;top:29px}
+ .sticker--headphones{--sticker-width:85px;right:-8px;top:-8px}
+ .sticker--clapperboard{--sticker-width:98px;--sticker-angle:-13deg;right:-9px;top:-15px}
+ .bts-heading{display:block;min-height:auto;padding-right:0}
+ .sticker--memories{--sticker-width:177px;position:relative;top:auto;right:auto;margin:12px 4px 6px auto}
+ .sticker--good-times{--sticker-width:128px;right:9px;top:-12px}
+ .sticker--tape-top{--sticker-width:86px;left:12px;top:-9px}
+ .sticker--tape-bottom{--sticker-width:82px;right:8px;bottom:-16px}
+ .bts-section .bts-gallery{gap:23px;margin-top:26px}
+}
+@media(max-width:350px){
+ .sticker--artist-at-work,.sticker--headphones,.sticker--clapperboard{right:-6px}
+ .sticker--work{right:1px}
+}
+@media(prefers-reduced-motion:reduce){.portfolio-sticker{opacity:1!important;scale:1!important;animation:none!important}}

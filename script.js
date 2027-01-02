@@ -23,8 +23,6 @@ tabs.forEach((tab,index)=>{
     if(target){event.preventDefault();selectTab(target,true);}
   });
 });
-const sticker=document.querySelector('.peel-sticker');
-if(sticker)sticker.addEventListener('click',()=>sticker.setAttribute('aria-expanded',String(sticker.getAttribute('aria-expanded')!=='true')));
 const dialog=document.getElementById('artwork-dialog');
 if(dialog){
   const picture=dialog.querySelector('img'),caption=dialog.querySelector('p'),close=dialog.querySelector('.dialog-close');
@@ -86,6 +84,20 @@ if(!reduceMotion.matches && 'IntersectionObserver' in window){
   reduceMotion.addEventListener('change',event=>{
     if(event.matches){observer.disconnect();document.querySelectorAll('.motion-reveal').forEach(el=>el.classList.add('is-visible'));}
   });
+  // Decorative stickers pop in once when entering the viewport.
+  const stickerObserver=new IntersectionObserver(entries=>{
+    for(const entry of entries){if(entry.isIntersecting){
+      entry.target.classList.remove('sticker-pending');
+      entry.target.classList.add('sticker-popped');
+      stickerObserver.unobserve(entry.target);
+    }}
+  },{threshold:0,rootMargin:'0px 0px 0px 0px'});
+  document.querySelectorAll('.portfolio-sticker:not(.portrait-sticker-anchor .portfolio-sticker)').forEach(el=>{
+    if(el.getBoundingClientRect().top>window.innerHeight+20){el.classList.add('sticker-pending');stickerObserver.observe(el);}
+  });
+  reduceMotion.addEventListener('change',event=>{
+    if(event.matches){stickerObserver.disconnect();document.querySelectorAll('.sticker-pending').forEach(el=>el.classList.remove('sticker-pending'));}
+  });
   const progress=document.createElement('div');progress.className='scroll-progress';progress.setAttribute('aria-hidden','true');document.body.prepend(progress);
   let pending=false;
   function updateProgress(){
@@ -99,3 +111,4 @@ if(!reduceMotion.matches && 'IntersectionObserver' in window){
   window.addEventListener('load',requestProgress);
   requestProgress();
 }
+

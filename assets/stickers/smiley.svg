@@ -1,0 +1,28 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Sticker pack / Portfolio &#226;&#128;&#148; review">
+<g id="Sticker / Smiley face">
+<g id="Generated icon" filter="url(#filter0_d_0_1)">
+<g id="smiley-sticker">
+<path id="white-cutout" d="M88.9996 12.0001C132 10.0001 167 45.0001 168 88.0001C170 131 136 167 92.9996 168C48.9996 170 12.9996 136 11.9996 93.0001C9.99961 49.0001 44.9996 13.0001 88.9996 12.0001Z" fill="white"/>
+<path id="yellow-face" d="M88.9999 24.0003C126 22.0003 155 52.0003 156 88.0003C158 125 128 155 92.9999 156C54.9999 158 24.9999 128 23.9999 93.0003C21.9999 55.0003 52.9999 25.0003 88.9999 24.0003Z" fill="#F6C324" stroke-width="7" stroke-linejoin="round" stroke="#171512"/>
+<g id="eyes">
+<path id="Vector" d="M66 50.9999C73 49.9999 77 57.9999 76 68.9999C77 78.9999 73 86.9999 67 86.9999C60 86.9999 57 78.9999 58 68.9999C58 58.9999 60 51.9999 66 50.9999Z" fill="#171512"/>
+<path id="Vector_2" d="M111 50C118 51 121 59 120 69C121 80 117 87 111 86C105 86 102 78 103 68C102 58 105 50 111 50Z" fill="#171512"/>
+</g>
+<path id="smile" d="M49 102C55 121 70 133 89 133C109 134 125 120 131 101" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke="#171512"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_1" x="-4" y="-2" width="190" height="190" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="1" dy="3"/>
+<feGaussianBlur stdDeviation="2.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.15 0 0 0 0 0.12 0 0 0 0 0.06 0 0 0 0.14 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+</filter>
+</defs>
+</svg>

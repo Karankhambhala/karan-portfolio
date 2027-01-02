@@ -1,0 +1,28 @@
+<svg width="203" height="66" viewBox="0 0 203 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Sticker pack / Portfolio &#226;&#128;&#148; review">
+<g id="Sticker / Masking tape">
+<g id="Translucent torn paper tape" filter="url(#filter0_d_0_1)">
+<path id="Vector" d="M6.50293 5L191.503 3L186.503 11L194.503 17L188.503 25L195.503 33L188.503 40L193.503 51L187.503 57L6.50293 55L11.5029 48L4.50293 40L10.5029 31L4.50293 22L10.5029 13L6.50293 5Z" fill="#E8D8AE" fill-opacity="0.88" stroke-width="0.8" stroke="#CAB78F" stroke-opacity="0.45"/>
+<g id="Vector_2">
+<path d="M17.5029 10L180.503 8ZM15.5029 49L179.503 51Z" fill="black"/>
+<path d="M17.5029 10L180.503 8M15.5029 49L179.503 51" stroke-width="0.7" stroke="#B5A17C" stroke-opacity="0.34"/>
+</g>
+<g id="Vector_3">
+<path d="M22.5029 14L172.503 12ZM21.5029 17L171.503 15ZM22.5029 39L172.503 37ZM21.5029 43L171.503 42Z" fill="black"/>
+<path d="M22.5029 14L172.503 12M21.5029 17L171.503 15M22.5029 39L172.503 37M21.5029 43L171.503 42" stroke-width="0.7" stroke="#FFF9E8" stroke-opacity="0.23"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_1" x="-2.49707" y="-2" width="206" height="70" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="1" dy="3"/>
+<feGaussianBlur stdDeviation="2.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.15 0 0 0 0 0.12 0 0 0 0 0.06 0 0 0 0.13 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+</filter>
+</defs>
+</svg>
